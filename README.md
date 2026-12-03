@@ -6,7 +6,7 @@ A small Vue 3 + Vite + TypeScript todo app.
 
 ### Prerequisites
 
-- Node.js TODO
+- Node.js `>=22.12`
 - [pnpm](https://pnpm.io/installation)
 
 ### Clone
